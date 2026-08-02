@@ -358,19 +358,10 @@ startxref
         {/* Hero Content Container */}
         <div className="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center">
           
-          {/* Profile Photo / Avatar Circle */}
-          <div className="hero-elem relative mb-8 group">
-            <div className="w-32 h-32 md:w-40 md:h-40 rounded-full border-2 border-accent/80 p-1.5 bg-card-dark/60 backdrop-blur-sm shadow-dark-glow transition-transform duration-500 group-hover:scale-105">
-              <div className="w-full h-full rounded-full bg-gradient-to-br from-graphite via-primary to-accent/30 flex flex-col items-center justify-center text-white overflow-hidden relative border border-white/10">
-                <span className="font-mono text-3xl md:text-4xl font-extrabold tracking-widest text-white">BM</span>
-                <span className="text-[10px] font-mono uppercase tracking-widest text-accent mt-1">PRO</span>
-              </div>
-            </div>
-            {/* Status Pulse */}
-            <div className="absolute bottom-2 right-2 bg-emerald-500 text-white p-1.5 rounded-full border-2 border-primary shadow-lg flex items-center gap-1.5 px-2.5">
-              <span className="w-2 h-2 rounded-full bg-white animate-ping" />
-              <span className="text-[10px] font-mono font-medium tracking-tight">Disponible</span>
-            </div>
+          {/* Availability Badge */}
+          <div className="hero-elem inline-flex items-center gap-2.5 px-5 py-2.5 rounded-full bg-card-dark/70 border border-accent/40 text-gray-200 font-mono text-xs sm:text-sm mb-8 backdrop-blur-md shadow-lg shadow-accent/5">
+            <Briefcase className="w-4 h-4 text-accent shrink-0" />
+            <span className="font-medium tracking-wide">Disponible pour une nouvelle opportunité</span>
           </div>
 
           {/* Massive Name */}
