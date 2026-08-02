@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>BOUTCHOUANG MEPIN Brillant — Spécialiste Comptabilité, Contrôle & Audit & Entrepreneur Digital</title>
+    <meta name="description" content="Portfolio et CV Cinématographique de BOUTCHOUANG MEPIN Brillant — Spécialiste en Comptabilité, Contrôle et Audit (CCA), Entrepreneur Digital basé à Yaoundé, Cameroun." />
+    
+    <!-- Google Fonts: Plus Jakarta Sans, Cormorant Garamond, IBM Plex Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-background text-graphite font-sans antialiased selection:bg-accent selection:text-white overflow-x-hidden">
+    <!-- Overlay Bruit SVG pour texture cinématique (NE JAMAIS SUPPRIMER) -->
+    <div class="pointer-events-none fixed inset-0 z-[9999] opacity-[0.045] mix-blend-overlay">
+      <svg class="h-full w-full">
+        <filter id="noiseFilter">
+          <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#noiseFilter)" />
+      </svg>
+    </div>
+
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
